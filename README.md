@@ -76,25 +76,6 @@ build.bat
 - 不要提交配置、日志、聊天截图、浏览器抓包文件、缓存、构建产物或真实测试凭据。忽略规则不能保护已经被 Git 跟踪的文件，提交前还需要人工检查。
 - 当前认证接口使用 HTTP，无法通过 HTTPS 验证服务器身份，请仅在可信校园网中使用。
 
-## 发布到 GitHub
-
-解压后，以 CampusNet 文件夹作为仓库根目录，将其中的 README、隐藏配置文件及两个平台文件夹一起提交。
-
-本地已有 Git、且已在 GitHub 创建空仓库时，可在 CampusNet 目录中运行：
-
-```bash
-git init
-git add .
-git status
-git diff --cached --stat
-git commit -m "Initial commit: CampusNet v0.4.3"
-git branch -M main
-git remote add origin https://github.com/YOUR_USERNAME/CampusNet.git
-git push -u origin main
-```
-
-务必将 YOUR_USERNAME 替换为自己的 GitHub 用户名。首次提交前请检查暂存区内容，确认没有个人资料或凭据。
-
 ## 许可
 
 本仓库暂未指定开源许可证，由项目所有者决定后再添加 LICENSE 文件。公开源码不代表自动授予他人使用、修改或再分发的许可。
