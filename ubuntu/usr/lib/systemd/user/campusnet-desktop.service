@@ -1,0 +1,12 @@
+[Unit]
+Description=CampusNet Desktop background reconnect
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 /usr/lib/campusnet/campusnet.py run
+Restart=on-failure
+RestartSec=30
+RestartPreventExitStatus=2
+
+[Install]
+WantedBy=default.target

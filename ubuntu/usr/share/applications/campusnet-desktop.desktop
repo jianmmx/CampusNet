@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=校园网助手
+Name[en]=CampusNet Assistant
+Comment=校园网监控与自动重连
+Exec=campusnet-desktop
+Icon=campusnet-desktop
+Terminal=false
+Categories=Network;Utility;
+StartupNotify=true

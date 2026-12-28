@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+config.json
+status.json
+*.log
+*.har
+*.deb
+build/
+dist/

@@ -1,0 +1,43 @@
+# Python / IDE
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+*.deb
+*.egg-info/
+
+# Local settings and credentials
+.env
+.env.*
+config.json
+config.json.*
+status.json
+status.json.*
+*.log
+*.log.*
+*.har
+*.pcap
+*.pcapng
+*.cookie
+cookies.txt
+cookies.json
+*.lock
+*.tmp
+*.bak
+secrets/
+private/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
